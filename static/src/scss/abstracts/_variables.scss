@@ -28,6 +28,8 @@ $background-color: hsl(0, 0%, 97.5%) !default;
 /// @type Color
 $brand-color-light: hsl(0, 0%, 20%) !default;
 
+$brand-teal: hsl(178, 50%, 40%);
+
 /// Main brand color
 /// @type Color
 $brand-color: hsl(0, 0%, 13%) !default;
@@ -42,15 +44,15 @@ $sidebar-color: hsl(192, 15%, 94%) !default;
 
 /// Brand color dark
 /// @type Color
-$brand-color-dark:  hsl(245, 100%, 8%)!default;
+$brand-color-dark: hsl(245, 100%, 8%) !default;
 
 /// Secondary color
 /// @type Color
-$secondary-color: hsl(8, 77%, 56%) !default;
+$secondary-color: $brand-teal !default;
 
 /// Secondary color dark
 /// @type Color
-$secondary-color-dark: hsl(8, 61%, 50%) !default;
+$secondary-color-dark: darken($brand-teal, 10%) !default;
 
 /// White  color
 /// @type Color
@@ -97,7 +99,7 @@ $table-text-color: hsl(0, 0%, 37%) !default;
 
 /// Light Text color
 /// @type Color
-$light-text-color: hsl(0, 0%, 45%)!default;
+$light-text-color: hsl(0, 0%, 45%) !default;
 
 /// Light button color
 /// @type Color
@@ -213,6 +215,8 @@ $alert-color-border-success: hsl(136, 51%, 84%) !default;
 /// @type Color
 $alert-color-hlt-success: hwb(119 28% 36%) !default;
 
+
+
 /// Container's maximum width
 /// @type Length
 $max-width: 1180px !default;
@@ -220,8 +224,8 @@ $max-width: 1180px !default;
 /// OrgChart Colors
 /// @type Color
 
-$org-chart-primary: hsl(8, 77%, 56%);
-$org-chart-secondary:hsl(12, 17%, 29%);
+$org-chart-primary: $brand-teal;
+$org-chart-secondary: hsl(12, 17%, 29%);
 $org-chart-tertiary: hsl(12, 19%, 69%);
 $org-chart-quaternary: hsl(193, 100%, 39%);
 $org-chart-quinary: hsl(198, 100%, 29%);
@@ -239,8 +243,7 @@ $breakpoints: (
   'medium': 768px,
   'large': 992px,
   'x-large': 1200px,
-  'xx-large': 1400px
-) !default;
+  'xx-large': 1400px) !default;
 
 
 

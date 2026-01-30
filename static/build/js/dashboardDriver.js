@@ -4,7 +4,7 @@ const driver = window.driver.js.driver;
 
 
 var steps = [
-    { popover: { title: 'Dashboard', description: 'Horilla dashboard section' } },
+    { popover: { title: 'Dashboard', description: 'Wavehrm dashboard section' } },
     { element: '#attendance-activity-container', popover: { title: 'Mark Attendance', description: 'Used to mark your attendance' } },
 ];
 

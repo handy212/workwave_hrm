@@ -987,6 +987,11 @@ urlpatterns = [
         views.dashboard_components_toggle,
         name="dashboard-components-toggle",
     ),
+    path(
+        "dashboard-components-reset",
+        views.dashboard_components_reset,
+        name="dashboard-components-reset",
+    ),
     path("employee-chart-show", views.employee_chart_show, name="employee-chart-show"),
     path(
         "settings/enable-biometric-attendance/",

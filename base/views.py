@@ -6657,6 +6657,21 @@ def dashboard_components_toggle(request):
     return HttpResponse("")
 
 
+@login_required
+def dashboard_components_reset(request):
+    """
+    This function is used to reset personalized dashboard charts for employees
+    """
+    employee_charts = DashboardEmployeeCharts.objects.get_or_create(
+        employee=request.user.employee_get
+    )[0]
+    employee_charts.charts = []
+    employee_charts.save()
+    messages.success(request, _("Dashboard widgets reset."))
+    return HttpResponse("<script>window.location.reload()</script>")
+
+
+
 def check_chart_permission(request, charts):
     """
     This function is used to check the permissions for the charts
